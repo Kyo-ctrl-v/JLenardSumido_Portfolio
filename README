@@ -1,0 +1,55 @@
+# John Lenard Sumido — Personal Portfolio
+
+A responsive personal portfolio showcasing my academic, collaborative, and creative projects as a Bachelor of Science in Computer Science student at City College of Angeles.
+
+## Overview
+
+This portfolio highlights my experience and interests in:
+
+- Web and system development
+- Mobile applications
+- UI/UX design
+- Graphic design and branding
+- Data analytics
+- Networking and IT support
+
+## Featured Projects
+
+- M-CARE — OB-GYN Clinic Management System
+- Thrift-E — Online Thrift Shop
+- Moody Buddy — Mood Tracking Application
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- SVG
+
+## Website Features
+
+- Responsive desktop and mobile layouts
+- Dark and light themes
+- Interactive project filtering
+- Project case studies
+- Image galleries and previews
+- Embedded system demonstrations
+- Downloadable résumé and certificates
+
+## Running Locally
+
+Clone or download this repository and open `index.html` in a browser. Alternatively, use the Live Server extension in Visual Studio Code.
+
+No additional dependencies are required.
+
+## Author
+
+**John Lenard Sumido**
+
+- GitHub: https://github.com/Kyo-ctrl-v
+- LinkedIn: https://www.linkedin.com/in/lei-sums-a0979a410/
+- Email: jlenardsumido@gmail.com
+
+## Credits
+
+Academic and collaborative projects are presented for educational and professional portfolio purposes.
